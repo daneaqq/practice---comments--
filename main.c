@@ -25,5 +25,9 @@ int main() {
   const int N = 10;
   int mas1[N][N], mas2[N][N], result[N][N];
   srand(time(0));
+  generateRandomMas(mas1);
+  generateRandomMas(mas2);
+  printMas(mas1);
+  printMas(mas2);
   return 0;
 }
