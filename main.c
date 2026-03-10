@@ -3,6 +3,7 @@
 //После этого поэлементно сложить их и вывести на экран.
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h>
 
 const int N = 10;
 void printMas(int mas[N][N])  {
@@ -18,4 +19,11 @@ void generateRandomMas(int mas[N][N]){
   for (int i = 0; i < N; i++)
     for (int j = 0; j < N; j++)
       mas[i][j] = rand() % 101;
+}
+
+int main() {
+  const int N = 10;
+  int mas1[N][N], mas2[N][N], result[N][N];
+  srand(time(0));
+  return 0;
 }
