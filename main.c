@@ -48,6 +48,15 @@ int mas[N][N], i, j, min;
 srand(time(0));
 generateRandomMas(mas);
 printMas(mas);
+printf("Минимумы в строках: ");
+for (i = 0; i < N; i++) {
+    min = mas[i][0];
+      for (j = 0; j < N; j++)
+        if (min > mas[i][j])
+            min = mas[i][j];
+      printf("%3d", min);
+}
+printf("\n");
 }
 
 
