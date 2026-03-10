@@ -29,5 +29,9 @@ int main() {
   generateRandomMas(mas2);
   printMas(mas1);
   printMas(mas2);
+  for (int i = 0; i < N; i++)
+    for (int j = 0; j < N; j++)
+      result[i][j] = mas1[i][j] + mas2[i][j];
+  printMas(result);
   return 0;
 }
